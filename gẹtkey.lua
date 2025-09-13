@@ -3,7 +3,6 @@ local TweenService = game:GetService("TweenService")
 local player = Players.LocalPlayer
 
 loadstring(game:HttpGet("https://raw.githubusercontent.com/bephat2k12/intro/refs/heads/main/New%20Text%20Document%20(3).txt"))()
-
 -- Firework function
 local function createFirework()
     if not player.Character or not player.Character:FindFirstChild("HumanoidRootPart") then return end
@@ -369,4 +368,5 @@ Tabs.Main1:AddButton({
     Callback=function()
         loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-BlueX/BlueX-Hub/refs/heads/main/Main.lua"))()
     end
+
 })
